@@ -1,0 +1,60 @@
+{
+  "budget_minutes": 120,
+  "fictional": true,
+  "stories": [
+    {
+      "id": "s1",
+      "title": "The River in the Dry Season (fictional example)",
+      "community": "Example Community A (fictional)",
+      "theme": "river",
+      "minutes": 35,
+      "consent": "granted",
+      "credit": "Narrator A (fictional)"
+    },
+    {
+      "id": "s2",
+      "title": "Seeds Kept for Planting (fictional example)",
+      "community": "Example Community B (fictional)",
+      "theme": "seasons",
+      "minutes": 30,
+      "consent": "granted",
+      "credit": "Narrator B (fictional)"
+    },
+    {
+      "id": "s3",
+      "title": "A Trail Between Villages (fictional example)",
+      "community": "Example Community A (fictional)",
+      "theme": "river",
+      "minutes": 40,
+      "consent": "granted",
+      "credit": "Narrator C (fictional)"
+    },
+    {
+      "id": "s4",
+      "title": "Songs for a Celebration (fictional example)",
+      "community": "Example Community C (fictional)",
+      "theme": "celebration",
+      "minutes": 25,
+      "consent": "pending",
+      "credit": "Narrator D (fictional)"
+    },
+    {
+      "id": "s5",
+      "title": "Names of Winds (fictional example)",
+      "community": "Example Community B (fictional)",
+      "theme": "seasons",
+      "minutes": 20,
+      "consent": "granted",
+      "credit": ""
+    },
+    {
+      "id": "s6",
+      "title": "The Long Rain (fictional example)",
+      "community": "Example Community C (fictional)",
+      "theme": "seasons",
+      "minutes": 45,
+      "consent": "granted",
+      "credit": "Narrator E (fictional)"
+    }
+  ]
+}
